@@ -1,0 +1,3 @@
+Nota para cuando lo descargues en otro PC
+
+Como node_modules y target no se suben a GitHub, si alguna vez clonas el repositorio en otro ordenador solo tendrás que ejecutar npm install y npm run tauri dev (o npm run tauri build) para regenerarlos.
